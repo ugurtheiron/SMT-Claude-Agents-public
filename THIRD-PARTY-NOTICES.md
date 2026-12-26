@@ -7,8 +7,7 @@ those terms apply to that folder only.
 
 Provenance was checked by comparing each `SKILL.md` body with the upstream
 repository (frontmatter ignored). "Verified" means the body is identical to the
-named upstream revision; "not verified" means no upstream license could be
-established, and nothing was added.
+named upstream revision.
 
 The catalogue adds frontmatter fields (`id`, `source`, `category`, ...) to the
 skill files it redistributes; skill bodies are unchanged. Only `SKILL.md` and the
@@ -29,13 +28,6 @@ license file are shipped here, not the upstream helper files (scripts, reference
 | `library/en/skills/artifacts-builder` | [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder) (renamed upstream to `web-artifacts-builder`) | Apache-2.0 | `LICENSE.txt` copied verbatim from upstream `web-artifacts-builder`. Body identical to upstream except the top-level heading. Verified. |
 | `library/en/skills/resemble-detect` | [resemble-ai/detect-skill](https://github.com/resemble-ai/detect-skill) | Apache-2.0 | `LICENSE` copied verbatim from upstream. Body identical to upstream revision `d717dc1` (2026-04-09); upstream has since been extended. Verified. |
 
-## Skills whose license text could not be established
-
-| Component | Upstream source | Declared license | Notes |
-|---|---|---|---|
-| `library/en/skills/skill-share` | Body is identical to [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/skill-share), which carries no license file. | "Complete terms in LICENSE.txt" (file does not exist) | Source not verified. No license text was added. |
-| `library/en/skills/twitter-algorithm-optimizer` | Body is identical to [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/twitter-algorithm-optimizer), which carries no license file. | "AGPL-3.0 (referencing Twitter's algorithm source)" | Frontmatter declares AGPL-3.0 (with a reference to twitter/the-algorithm), but the grant could not be verified, so no license text was added. Source not verified. |
-
 ## Generated copies
 
 | Component | Notes |
@@ -47,6 +39,7 @@ license file are shipped here, not the upstream helper files (scripts, reference
 | Component | Notes |
 |---|---|
 | `docx`, `pdf`, `pptx`, `xlsx` (formerly `library/en/skills/`) | Removed: they declared "Proprietary. LICENSE.txt has complete terms" and are distributed upstream under a proprietary license (all rights reserved), which cannot be redistributed under MIT. Obtain them from [anthropics/skills](https://github.com/anthropics/skills) instead. |
+| `skill-share`, `twitter-algorithm-optimizer` (formerly `library/en/skills/`) | Removed: no license permitting redistribution could be established. The bodies match [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills), which carries no license file. |
 
 ## Seed content
 
