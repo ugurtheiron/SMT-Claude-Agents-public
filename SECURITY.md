@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-This library has no versioned releases. Only the latest commit on `main` is supported, including the plugin bundles generated from it under `plugins/`.
+Only the latest release and the latest commit on `main` are supported, including the plugin bundles generated from it under `plugins/`.
 
 ## Reporting a vulnerability
 
