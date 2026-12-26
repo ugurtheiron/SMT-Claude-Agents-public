@@ -13,6 +13,12 @@ for [Claude Code](https://claude.com/claude-code), next to bundles that point
 to well-known external catalogues. The library also feeds the SafeMate AI Hub
 directory (a public directory site is in progress).
 
+**Where it comes from:** 644 of the 669 resources are seeded from
+[davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) (MIT).
+Added in this repository: 10 multi-agent teams, the plugin marketplace and its
+generator, 15 ecosystem bundles, the Turkish metadata, and the validation
+scripts and CI. See [Credits](#credits).
+
 ```
 /plugin marketplace add ugurtheiron/SMT-Claude-Agents-public
 /plugin install full-stack-dev-team@safemate-agents
